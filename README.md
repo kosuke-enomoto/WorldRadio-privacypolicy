@@ -1,2 +1,0 @@
-# WorldRadio-privacypolicy
-privacy policy
